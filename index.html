@@ -175,6 +175,19 @@
   }
   .ach-stat span{display:block;margin-top:4px;color:var(--muted);font-size:15px;font-weight:700}
 
+  /* ---------- Promo video ---------- */
+  .promo-video{padding-top:34px}
+  .video-frame{
+    background:#000;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+    max-width:480px;
+    margin:0 auto;
+    box-shadow:0 18px 50px rgba(0,0,0,.5);
+  }
+  .video-frame video{display:block;width:100%;height:auto}
+
   /* ---------- Sections ---------- */
   section{padding:58px 0 8px}
   .sec-head{margin-bottom:26px}
@@ -458,6 +471,18 @@
 </header>
 
 <main class="wrap">
+
+  <!-- ================= PROMO VIDEO ================= -->
+  <section class="promo-video" aria-labelledby="video-h">
+    <div class="sec-head">
+      <div class="bar" aria-hidden="true"></div>
+      <h2 id="video-h">شوف الإعلان</h2>
+      <p>دقيقة واحدة — كل اللي في التطبيق: المكتبة، المنصات، والبحث.</p>
+    </div>
+    <div class="video-frame">
+      <video controls preload="metadata" playsinline src="StreamFinder-ad-v3.mp4"></video>
+    </div>
+  </section>
 
   <!-- ================= ACHIEVEMENT ================= -->
   <section class="achievement" aria-labelledby="ach-h">
